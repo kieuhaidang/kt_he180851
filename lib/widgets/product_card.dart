@@ -59,13 +59,6 @@ class ProductCard extends StatelessWidget {
           maxLines: 2,
           overflow: TextOverflow.ellipsis,
         ),
-        const SizedBox(height: 2),
-        Text(
-          product.description,
-          style: TextStyle(color: Colors.grey[600], fontSize: 11),
-          maxLines: 1,
-          overflow: TextOverflow.ellipsis,
-        ),
         const SizedBox(height: 6),
         Row(
           mainAxisAlignment: MainAxisAlignment.start,
